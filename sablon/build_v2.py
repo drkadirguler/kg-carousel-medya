@@ -128,7 +128,7 @@ def slide_html(i, n, s, th, spec_dir):
         mk = "".join(
             f'<div class="mk{" on" if m.get("active") else ""}" style="left:{m["x"]*100:.1f}%;top:{m["y"]*100:.1f}%"><span>{m.get("n","")}</span></div>'
             for m in sp.get("markers", []))
-        hgt = 620 if s.get("cover") else 580
+        hgt = s.get("h", 620 if s.get("cover") else 580)
         block = (f'<div class="spot" style="height:{hgt}px"><img src="data:{mt};base64,{b64(pp)}" style="object-position:{sp.get("pos","50% 50%")}">{mk}</div>'
                  f'<div class="illtx" style="top:{320+hgt+40}px;{"font-size:64px" if s.get("cover") else ""}">{s.get("text","")}</div>')
     elif "illus" in s:  # çizim slaytı: üstte çizim, altta kısa metin
