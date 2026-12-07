@@ -126,7 +126,7 @@ def slide_html(i, n, s, th, spec_dir):
         sp = s["spot"]; pp = sp["photo"] if os.path.isabs(sp["photo"]) else os.path.join(spec_dir, sp["photo"])
         mt = mimetypes.guess_type(pp)[0] or "image/jpeg"
         mk = "".join(
-            f'<div class="mk{" on" if m.get("active") else ""}" style="left:{m["x"]*100:.1f}%;top:{m["y"]*100:.1f}%"><span>{m.get("n","")}</span></div>'
+            f'<div class="mk{" on" if m.get("active") else ""}{" sm" if sp.get("small") else ""}" style="left:{m["x"]*100:.1f}%;top:{m["y"]*100:.1f}%"><span>{m.get("n","")}</span></div>'
             for m in sp.get("markers", []))
         hgt = s.get("h", 620 if s.get("cover") else 580)
         block = (f'<div class="spot" style="height:{hgt}px"><img src="data:{mt};base64,{b64(pp)}" style="object-position:{sp.get("pos","50% 50%")}">{mk}</div>'
@@ -172,6 +172,8 @@ li.rli:not(:last-child) .rnum:after{{content:"";position:absolute;left:58px;top:
 .spot img{{width:100%;height:100%;object-fit:cover;display:block}}
 .mk{{position:absolute;width:74px;height:74px;margin:-37px 0 0 -37px;border-radius:50%;background:rgba(255,255,255,.92);border:5px solid {acc};display:flex;align-items:center;justify-content:center;font-family:{SANS};font-weight:700;font-size:34px;color:{acc};box-shadow:0 6px 16px rgba(0,0,0,.25)}}
 .mk.on{{background:{acc};color:#fff;width:92px;height:92px;margin:-46px 0 0 -46px;box-shadow:0 0 0 14px rgba(255,255,255,.35),0 6px 16px rgba(0,0,0,.25)}}
+.mk.sm{{width:40px;height:40px;margin:-20px 0 0 -20px;border-width:3px;font-size:22px;box-shadow:0 3px 8px rgba(0,0,0,.25)}}
+.mk.on.sm{{width:48px;height:48px;margin:-24px 0 0 -24px;font-size:26px;box-shadow:0 0 0 7px rgba(255,255,255,.45),0 3px 8px rgba(0,0,0,.25)}}
 .ill{{position:absolute;left:70px;right:70px;top:320px;height:600px;border-radius:36px;background:{LINE2};display:flex;align-items:center;justify-content:center}}
 .ill svg{{width:100%;height:100%}}
 .illtx{{position:absolute;left:90px;right:90px;top:960px;font-weight:700;font-size:56px;line-height:1.18;letter-spacing:-.5px}}

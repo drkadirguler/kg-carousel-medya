@@ -8,25 +8,26 @@
     "photo": "diz_on.png",
     "markers": [
      {
-      "x": 0.497,
-      "y": 0.42,
+      "x": 0.4918,
+      "y": 0.4555,
       "n": 1,
       "active": false
      },
      {
-      "x": 0.565,
-      "y": 0.56,
+      "x": 0.5377,
+      "y": 0.5219,
       "n": 2,
       "active": false
      },
      {
-      "x": 0.43,
-      "y": 0.56,
+      "x": 0.4467,
+      "y": 0.5219,
       "n": 3,
       "active": false
      }
     ],
-    "pos": "50% 45%"
+    "pos": "50% 45%",
+    "small": true
    },
    "text": "Diziniz tam olarak <b>NERESİ</b> ağrıyor?<br><span style=\"display:block;margin-top:18px;font-family:Carlito,sans-serif;font-weight:400;font-size:34px;line-height:1.3\">Ağrının yeri, nedenini tahmin etmede en önemli ipuçlarından biri.</span>",
    "h": 540
@@ -37,13 +38,14 @@
     "photo": "diz_on.png",
     "markers": [
      {
-      "x": 0.497,
-      "y": 0.42,
+      "x": 0.4918,
+      "y": 0.4555,
       "n": 1,
       "active": true
      }
     ],
-    "pos": "50% 45%"
+    "pos": "50% 45%",
+    "small": true
    },
    "text": "<b>Diz kapağının önü ve altı</b><br><span style=\"display:block;margin-top:18px;font-family:Carlito,sans-serif;font-weight:400;font-size:34px;line-height:1.3\">Merdiven inerken, çömelirken ya da uzun oturduktan sonra kalkarken artıyorsa <b>diz kapağı ile uyluk kemiği arasındaki zorlanma</b> ya da <b>diz kapağı tendonu</b> akla gelir.</span>",
    "h": 540
@@ -54,13 +56,14 @@
     "photo": "diz_on.png",
     "markers": [
      {
-      "x": 0.565,
-      "y": 0.56,
+      "x": 0.5377,
+      "y": 0.5219,
       "n": 2,
       "active": true
      }
     ],
-    "pos": "50% 45%"
+    "pos": "50% 45%",
+    "small": true
    },
    "text": "<b>Dizin iç tarafı</b> (öbür dize bakan yüz)<br><span style=\"display:block;margin-top:18px;font-family:Carlito,sans-serif;font-weight:400;font-size:34px;line-height:1.3\">İleri yaşta <b>kireçlenme</b> en sık burada başlar. İç-alt tarafta batma şeklinde ağrı kas bağlantı yerindeki <b>keseden (pes anserin)</b> olabilir. Dönme hareketiyle başladıysa <b>iç menisküs</b> de akla gelir.</span>",
    "h": 540
@@ -71,13 +74,14 @@
     "photo": "diz_on.png",
     "markers": [
      {
-      "x": 0.43,
-      "y": 0.56,
+      "x": 0.4467,
+      "y": 0.5219,
       "n": 3,
       "active": true
      }
     ],
-    "pos": "50% 45%"
+    "pos": "50% 45%",
+    "small": true
    },
    "text": "<b>Dizin dış tarafı</b><br><span style=\"display:block;margin-top:18px;font-family:Carlito,sans-serif;font-weight:400;font-size:34px;line-height:1.3\">Koşanlarda ve uzun yürüyüşte artan dış yan ağrısı çoğu zaman uyluğun dışındaki <b>bandın (iliotibial bant)</b> zorlanmasıdır. Takılma ya da kilitlenme varsa <b>dış menisküs</b> de değerlendirilmeli.</span>",
    "h": 540
@@ -89,13 +93,14 @@
     "photo": "diz_arka.png",
     "markers": [
      {
-      "x": 0.498,
-      "y": 0.43,
+      "x": 0.4857,
+      "y": 0.4615,
       "n": 4,
       "active": true
      }
     ],
-    "pos": "50% 45%"
+    "pos": "50% 45%",
+    "small": true
    },
    "text": "<b>Diz arkası</b><br><span style=\"display:block;margin-top:18px;font-family:Carlito,sans-serif;font-weight:400;font-size:34px;line-height:1.3\">Dolgunluk ve gerginlik hissi en sık <b>Baker kistinden</b> olur; çoğu zaman dizin içindeki başka bir sorunla birlikte görülür. Baldıra yayılan şişlik ve kızarıklık varsa beklemeden doktora başvurun.</span>"
   },
