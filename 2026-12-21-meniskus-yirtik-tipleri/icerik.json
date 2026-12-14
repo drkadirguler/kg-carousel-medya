@@ -1,0 +1,40 @@
+{
+ "theme": "lacivert",
+ "slides": [
+  {
+   "label": "Menisküs",
+   "illus": "kapak.svg",
+   "text": "MR'da menisküs yırtığı mı çıktı? <b>Her yırtık aynı değil.</b>"
+  },
+  {
+   "label": "Nedir",
+   "text": "Menisküs, dizde iki kemiğin arasında duran hilal şeklinde bir <b>yastık.</b> Yükü dağıtır, dizi dengede tutar, kıkırdağı korur."
+  },
+  {
+   "label": "Kanlanma",
+   "illus": "zonlar.svg",
+   "text": "Kan yalnızca <b>dış kenara</b> gelir; iç kısım kendiliğinden zor iyileşir."
+  },
+  {
+   "label": "Yırtık tipleri",
+   "illus": "grid1.svg",
+   "text": "Sık görülen <b>yırtık tipleri</b>"
+  },
+  {
+   "label": "Dikkat",
+   "illus": "grid2.svg",
+   "text": "Daha çok <b>dikkat</b> isteyenler"
+  },
+  {
+   "label": "Tedavi",
+   "text": "Her yırtık <b>ameliyat</b> demek değil. Orta yaş ve üstünde yavaş gelişen yırtıklarda Avrupa uzman uzlaşısına göre ilk tercih ameliyat değil. Karar; yırtığın tipine, yerine, şikâyetlere ve muayeneye göre verilir."
+  },
+  {
+   "label": "Sonuç",
+   "text": "MR'ı değil, <b>hastayı</b> tedavi ederiz.",
+   "cta_style": "ribbon",
+   "send_style": "ucus",
+   "share": "MR'ında menisküs yırtığı çıkan birine gönderin."
+  }
+ ]
+}
