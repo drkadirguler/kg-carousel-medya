@@ -1,0 +1,59 @@
+{
+ "theme": "adacayi",
+ "slides": [
+  {
+   "label": "Kıkırdak",
+   "h": 540,
+   "spot": {
+    "photo": "diz_on.png",
+    "small": true,
+    "markers": [
+     {
+      "x": 0.4918,
+      "y": 0.5219,
+      "n": "",
+      "active": true
+     }
+    ],
+    "pos": "50% 45%"
+   },
+   "text": "Kıkırdak <b>yeniden oluşabilir</b> mi?<br><span style=\"display:block;margin-top:18px;font-family:Carlito,sans-serif;font-weight:400;font-size:34px;line-height:1.3\">\"Stanford kireçlenmeyi çözdü\" haberini doğru okuyalım.</span>",
+   "cover": true
+  },
+  {
+   "label": "Haber",
+   "text": "Geçen hafta bu haberi çok gördünüz. Araştırma <b>gerçek</b> ve Science dergisinde yayımlandı. Ama başlıklar, sonucun bir adım ötesine geçti."
+  },
+  {
+   "label": "Ne bulundu",
+   "stat": "2 kat",
+   "stat_note": "Yaşlı farelerin diz kıkırdağında 15-PGDH adlı bir protein, gençlere göre yaklaşık 2 kat fazla.",
+   "text": "Bu protein baskılanınca farelerde <b>kıkırdak yeniden oluştu</b>, ağrı azaldı."
+  },
+  {
+   "label": "İnsanda",
+   "text": "Diz protezi ameliyatında çıkarılan kıkırdak <b>laboratuvarda</b> bu ilaca olumlu yanıt verdi. Ama kireçlenme için henüz <b>hiçbir hastaya</b> verilmedi."
+  },
+  {
+   "label": "Ne zaman",
+   "text": "İlacın hap hâli şu an insanlarda <b>kas güçsüzlüğü</b> için deneniyor. Kireçlenme için klinik çalışma henüz başlamadı. Sonuç <b>yıllar</b> alabilir."
+  },
+  {
+   "label": "Bugün",
+   "title": "Kireçlenmede <b>bugün</b> işe yarayanlar:",
+   "items": [
+    "Düzenli egzersiz ve uyluk kaslarını güçlendirmek",
+    "Fazla kiloyu azaltmak",
+    "Ağrıya göre ilaç ve fizik tedavi",
+    "Doğru tanı ve düzenli takip"
+   ]
+  },
+  {
+   "label": "Sonuç",
+   "text": "Umut gerçek, ama tedavi <b>henüz hazır değil.</b>",
+   "cta_style": "ribbon",
+   "send_style": "ucus",
+   "share": "Bu haberi paylaşan birine gönderin."
+  }
+ ]
+}
